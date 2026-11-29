@@ -2,7 +2,7 @@
   "hero": {
     "eyebrow": null,
     "headline": "I turn raw data into decisions someone can actually act on.",
-    "subhead": "Data analyst with a software engineering background — SQL, Python, and Power BI on the front end; clean, reproducible pipelines underneath. This site walks through the reasoning behind three of my projects, not just the links to them."
+    "subhead": "Data analyst with a software engineering background — SQL, Python, and Power BI on the front end; clean, reproducible pipelines underneath. This site walks through the reasoning behind four of my projects, not just the links to them."
   },
 
   "dataAnalyticsCaseStudies": [
@@ -12,8 +12,23 @@
       "title": "Olist E-Commerce Analytics",
       "tagline": "What 100,000 Brazilian orders reveal about revenue, loyalty, logistics, and the reviews that lie",
       "techStack": ["SQL", "SQLite", "Python", "Power BI"],
-      "headlineStat": { "number": "R$15.4M", "label": "GMV analyzed across 96,478 orders" },
+      "headlineStat": {
+        "number": "R$15.4M",
+        "label": "GMV analyzed across 96,478 orders"
+      },
       "github": "https://github.com/RohanMishra47/olist-ecommerce-analytics"
+    },
+    {
+      "id": "airline-loyalty",
+      "tier": "case-study",
+      "title": "Airline Loyalty Program Analytics",
+      "tagline": "What drives value and churn in an airline loyalty program, and what a 2018 enrollment promotion did and didn't change",
+      "techStack": ["SQL", "SQLite", "Python", "Power BI"],
+      "headlineStat": {
+        "number": "27.9%",
+        "label": "Growth in flights in 2018, stepping up sharply from May"
+      },
+      "github": "https://github.com/RohanMishra47/airline-loyalty-analytics"
     },
     {
       "id": "ott-streaming",
@@ -21,7 +36,10 @@
       "title": "OTT Streaming Platform Analytics",
       "tagline": "Why the highest-rated titles aren't the most popular — and what that means for content strategy",
       "techStack": ["SQL", "SQLite", "Python", "Power BI"],
-      "headlineStat": { "number": "r = 0.18", "label": "Rating vs. popularity correlation" },
+      "headlineStat": {
+        "number": "r = 0.18",
+        "label": "Rating vs. popularity correlation"
+      },
       "github": "https://github.com/RohanMishra47/ott-streaming-analytics"
     }
   ],
@@ -31,7 +49,13 @@
     "tier": "engineering-featured",
     "title": "Vortex — Geographically Distributed URL Shortener",
     "tagline": "Sub-50ms redirects at the edge, with real-time analytics that don't slow down the click",
-    "techStack": ["Next.js", "TypeScript", "Vercel Edge Functions", "PostgreSQL", "Redis"],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Vercel Edge Functions",
+      "PostgreSQL",
+      "Redis"
+    ],
     "headlineStat": { "number": "10-50ms", "label": "Cached redirect time" },
     "github": "https://github.com/RohanMishra47/vortex",
     "live": "https://vortex-pi-beige.vercel.app/"
